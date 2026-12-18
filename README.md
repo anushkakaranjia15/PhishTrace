@@ -2,6 +2,7 @@
 # 🛡️ PhishTrace
 
 ### Decode. Detect. Defend.
+[![Launch Live App](https://img.shields.io/badge/Launch-Live%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://phishtrace-9x48jpstq89qecfnxcm8hu.streamlit.app)
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
