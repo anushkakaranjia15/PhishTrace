@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db

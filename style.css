@@ -1,0 +1,541 @@
+
+/* ==========================================
+   PHISHTRACE - CYBER INTELLIGENCE THEME
+   Decode. Detect. Defend.
+========================================== */
+
+:root {
+    --background: #080F1C;
+    --card: #142133;
+    --primary: #2DD4BF;
+    --high: #F87171;
+    --medium: #FBBF24;
+    --low: #2DD4BF;
+    --text: #F1F5F9;
+    --muted: #9BAFC5;
+    --blue: #38BDF8;
+    --border: #26364D;
+}
+
+
+/* Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #101A2B;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: var(--text);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--primary);
+}
+
+
+/* Headings */
+
+h1, h2, h3, h4 {
+    color: var(--text) !important;
+    font-weight: 700;
+}
+
+p, label {
+    color: var(--text);
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--muted) !important;
+}
+
+
+/* PhishTrace branding */
+
+.brand-title {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--text);
+    margin-bottom: 0;
+}
+
+.brand-accent {
+    color: var(--primary);
+}
+
+.brand-tagline {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+
+/* Page header */
+
+.page-header {
+    background: linear-gradient(
+        110deg,
+        #142133,
+        #0D2630
+    );
+
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.page-header h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.page-header p {
+    color: var(--muted);
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+
+/* Dashboard metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 125px;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--primary);
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 18px rgba(45, 212, 191, 0.10);
+}
+
+[data-testid="stMetricLabel"] p {
+    color: var(--muted) !important;
+    font-size: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--primary) !important;
+    font-weight: 700;
+}
+
+
+/* Custom intelligence cards */
+
+.intel-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.intel-label {
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.intel-value {
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+
+/* Risk badges */
+
+.risk-high {
+    color: var(--high);
+    background: rgba(248, 113, 113, 0.12);
+    border: 1px solid var(--high);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.risk-medium {
+    color: var(--medium);
+    background: rgba(251, 191, 36, 0.12);
+    border: 1px solid var(--medium);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.risk-low {
+    color: var(--low);
+    background: rgba(45, 212, 191, 0.12);
+    border: 1px solid var(--low);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+
+/* Input fields */
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    background-color: #101A2B !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--primary) !important;
+}
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: var(--muted) !important;
+}
+
+
+/* Input labels */
+
+[data-testid="stWidgetLabel"] p {
+    color: var(--text) !important;
+    font-weight: 500;
+}
+
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    background-color: var(--primary);
+    color: #080F1C !important;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    font-weight: 700;
+    min-height: 42px;
+
+    transition: all 0.2s ease;
+}
+
+.stButton > button p,
+.stDownloadButton > button p,
+.stFormSubmitButton > button p {
+    color: #080F1C !important;
+    font-weight: 700;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #5EEAD4;
+    border-color: #5EEAD4;
+    box-shadow:
+        0 0 15px rgba(45, 212, 191, 0.25);
+}
+
+
+/* Tabs */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    background-color: #101A2B;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--text) !important;
+    font-weight: 600;
+}
+
+.stTabs [data-baseweb="tab"] p {
+    color: var(--text) !important;
+}
+
+.stTabs [aria-selected="true"] p {
+    color: var(--primary) !important;
+}
+
+
+/* Expandable sections */
+
+[data-testid="stExpander"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--text) !important;
+}
+
+
+/* File uploader */
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--card);
+    border: 1px dashed var(--primary);
+    border-radius: 10px;
+}
+
+
+/* Data tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+
+/* Scan animation */
+
+.scanner-box {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--card);
+    border: 1px solid var(--primary);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.scanner-line {
+    height: 3px;
+    width: 100%;
+    background: var(--primary);
+    box-shadow: 0 0 15px var(--primary);
+
+    animation: scanner 2s ease-in-out infinite;
+}
+
+@keyframes scanner {
+    0% {
+        transform: translateY(-15px);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: translateY(15px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-15px);
+        opacity: 0.3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scanner-line {
+        animation: none;
+    }
+
+    [data-testid="stMetric"] {
+        transition: none;
+    }
+}
+
+
+/* Horizontal dividers */
+
+hr {
+    border-color: var(--border) !important;
+}
+
+
+/* Footer */
+
+.phishtrace-footer {
+    color: var(--muted);
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    margin-top: 30px;
+}
+
+/* ==========================================
+   PHISHTRACE - FINAL UI REFINEMENTS
+========================================== */
+
+/* Fix brand colors */
+
+[data-testid="stSidebar"] .brand-title {
+    color: #F1F5F9 !important;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+[data-testid="stSidebar"] .brand-accent {
+    color: #2DD4BF !important;
+}
+
+[data-testid="stSidebar"] .brand-tagline {
+    color: #9BAFC5 !important;
+}
+
+
+/* Improve sidebar heading visibility */
+
+[data-testid="stSidebar"]
+[data-testid="stCaptionContainer"] p {
+    color: #CBD5E1 !important;
+    font-weight: 600;
+}
+
+
+/* Professional navigation menu */
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"] label {
+    padding: 9px 12px;
+    border-radius: 7px;
+    margin-bottom: 3px;
+    width: 100%;
+    transition: background 0.2s ease;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"] label:hover {
+    background-color: #142D3B;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"] label:has(input:checked) {
+    background-color: #164E48;
+    border-left: 3px solid #2DD4BF;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stRadio"] label:has(input:checked) p {
+    color: #2DD4BF !important;
+    font-weight: 600;
+}
+
+
+/* Improve metric card appearance */
+
+[data-testid="stMetric"] {
+    min-height: 105px;
+    padding: 16px 20px;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: #CBD5E1 !important;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] * {
+    color: #2DD4BF !important;
+    font-weight: 800;
+}
+
+
+/* Risk-specific metric colors */
+
+.st-key-high_risk [data-testid="stMetricValue"],
+.st-key-high_risk [data-testid="stMetricValue"] * {
+    color: #F87171 !important;
+}
+
+.st-key-medium_risk [data-testid="stMetricValue"],
+.st-key-medium_risk [data-testid="stMetricValue"] * {
+    color: #FBBF24 !important;
+}
+
+.st-key-low_risk [data-testid="stMetricValue"],
+.st-key-low_risk [data-testid="stMetricValue"] * {
+    color: #2DD4BF !important;
+}
+
+
+/* Reduce unnecessary spacing */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.page-header {
+    padding: 18px 24px;
+    margin-bottom: 12px;
+}
+
+.page-header h2 {
+    font-size: 26px;
+}
+
+hr {
+    margin-top: 15px !important;
+    margin-bottom: 15px !important;
+}
+
+
+/* Improve chart appearance */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #142133;
+    border: 1px solid #26364D;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+/* Scrollbar styling */
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080F1C;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2DD4BF;
+}
